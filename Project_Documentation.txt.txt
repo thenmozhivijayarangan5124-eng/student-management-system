@@ -1,0 +1,25 @@
+ STUDENT MANAGEMENT SYSTEM
+
+1. Project Overview
+The Student Management System is a Java-based application used to manage student information. It allows users to add, view, search, update, and delete student records.
+
+ 2. Technologies Used
+- Programming Language: Java
+- IDE: Eclipse
+- Concepts: Object-Oriented Programming (OOP)
+- Collection: ArrayList
+- Input: Scanner
+
+ 3. Project Features
+1. Add Student – Adds new student details.
+2. View Students – Displays all student records.
+3. Search Student – Searches using Student ID.
+4. Update Student – Updates individual student details.
+5. Delete Student – Deletes a student record.
+
+ 4. Project Files
+- Student.java – Stores student details and provides getter, setter, and display methods.
+- StudentManagement.java – Contains the main menu and student management operations.
+
+ 5. Conclusion
+This project helped me understand Java programming, classes, objects, methods, ArrayList, and basic CRUD operations. It provides a simple way to manage student records.
